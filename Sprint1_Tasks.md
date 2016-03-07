@@ -6,7 +6,7 @@
     * User: Zach H.
     * Organization, Interest, Organization Position: Quinton M.
     * Friendship, Message: Keenan S.
-    * Job History, Update: 
+    * Job History, Update: Jordan J.
     * Photos, Summary: 
 * Implement DB: 
 * Seed data to dB: 
