@@ -18,4 +18,4 @@ Mar 6, 2016
 * Site folder structure as site.com/pawprint/sprintX with a folder set up for the master branch as site.com/master/sprintX
 * Creating tasks and assigning them
 * Coming up with ERD objects to assign to users
-* Finishing up at 8:20
+* Finishing up at 8:20PM
