@@ -3,7 +3,7 @@ Mar 6, 2016
 **Attendees**:  
     Keenan Shumard  
     Quinton Miller  
-    Zach Hogan
+    Zach Hogan  
 **Place**:
     Student Center  
 **Start Time**:  
