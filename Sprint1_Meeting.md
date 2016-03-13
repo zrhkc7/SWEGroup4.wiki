@@ -4,7 +4,7 @@ Mar 6, 2016
     Keenan Shumard  
     Quinton Miller  
     Zach Hogan  
-**Place**:
+**Place**:  
     Student Center  
 **Start Time**:  
     7:00PM  
