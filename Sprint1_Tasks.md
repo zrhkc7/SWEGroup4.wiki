@@ -8,9 +8,10 @@
     * Friendship, Message: Keenan S.
     * Job History, Update: Jordan J.
     * Photos, Summary: 
+* Set up server (ftp, mysql): Quinton M.
 * Implement DB: 
 * Seed data to dB: 
-* Rendering Application Form complete?: 
+* Rendering Application Form Complete?: 
 * Develop Testing Scenarios:  
   
 **Backlog**
