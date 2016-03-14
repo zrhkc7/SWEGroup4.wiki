@@ -4,13 +4,14 @@ Mar 13, 2016
     Keenan Shumard  
     Quinton Miller  
     Zach Hogan  
-    Jordan Jones
+    Jordan Jones  
 **Place**:  
-    McDonald's on Nifong
+    McDonald's on Nifong  
 **Start Time**:  
     7:30PM  
   
 * Discuss individual's ERDs
+* Discussed testing implementation
 * Combining ERDs  
 * Sent email to Justin over confusion on UI thing
 * Partially finished combining
