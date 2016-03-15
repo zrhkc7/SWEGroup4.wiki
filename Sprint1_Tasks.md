@@ -1,17 +1,32 @@
 **Current**:  
-* Sprint documentation: Quinton M
+* Sprint documentation: Quinton M.
+    * *In progress*
 * Set up Azure: Zach H.
+    * ~~Completed~~
 * Organize Github repo: Zach H.
+    * ~~Completed~~
 * Create ERD and DDL
     * User: Zach H.
+        * ~~Completed~~
     * Organization, Interest, Organization Position: Quinton M.
+        * ~~Completed~~
     * Friendship, Message: Keenan S.
+        * ~~Completed~~
     * Job History, Update: Jordan J.
-    * Photos, Summary: 
+        * ~~Completed~~
+    * Photos, Summary:
+        * **Unassigned**
 * Set up server (ftp, mysql): Quinton M.
+    * ~~Completed~~
 * Implement DB: 
-* Seed data to dB: 
-* Rendering Application Form Complete?: 
-* Develop Testing Scenarios:  
+    * **Unassigned**
+* Seed data to DB:
+    * **Unassigned**
+* Rendering Application Form Complete?:
+    * **Unassigned**
+* Develop Testing Scenarios:
+    * **Unassigned**
+* Exercise 2: Group
+    * *In progress*
   
-**Backlog**
+**Backlog**:
