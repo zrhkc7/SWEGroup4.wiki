@@ -29,15 +29,17 @@ Search -
   
 **Software Design**
 
-* Zach
+* Everyone make graphs or UMLs on separate wiki page
 
-* Keenan
+* Zach - Review Keenan
 
-* Quinton
+* Keenan - Review Quinton
 
-* Austin
+* Quinton - Review Austin
 
-* Jordan
+* Austin - Review Jordan
+
+* Jordan - Review Zach
 
 
 
