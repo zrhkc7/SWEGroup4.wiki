@@ -10,4 +10,5 @@ Due 2016-03-19 10:00:00 PM
 * Skills - add multiple, link from endorsements, top skills
 * Education - add multiple, highest education, location, friends that also went here, degree, field of study, gpa
 
-* Software Design - Link from Slack & Review Keenan
+**Software Design** 
+* Link from Slack & Review Keenan
