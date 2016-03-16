@@ -12,3 +12,7 @@ Due 2016-03-19 10:00:00 PM
 
 **Software Design** 
 * Link from Slack & Review Keenan
+*
+*
+*
+* https://swegroup4.slack.com/files/zrhkc7/F0T1K9XCY/uploads.pdf
