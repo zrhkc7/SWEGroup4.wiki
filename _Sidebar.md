@@ -3,6 +3,7 @@
 * [Zach](https://github.com/zrhkc7/SWEGroup4/wiki/Exercise2_zrhkc7)
 * [Jordan](https://github.com/zrhkc7/SWEGroup4/wiki/Exercise2_jrj2h7)
 * [Austin](https://github.com/zrhkc7/SWEGroup4/wiki/Exercise2_amd6y6)  
+* [Keenan] (https://github.com/zrhkc7/SWEGroup4/wiki/Exercise2_kjsb25)
 
 ###Design
 * [Security](https://github.com/zrhkc7/SWEGroup4/wiki/Design_Security)
