@@ -25,3 +25,11 @@ One problem I have had with notifications from many websites is receiving notifi
 User requirements:
 In your setting should be able to set which notifications you will and will not receive. 
 System requirements:
+
+
+
+
+
+
+
+https://drive.google.com/file/d/0B_jtRP37beNMQkdYNk92YlByNzA/view?usp=sharing
