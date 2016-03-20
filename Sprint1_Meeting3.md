@@ -14,3 +14,6 @@ Mar 20, 2016
 * Complied everyone's work into one cohesive document
 * Submitted Final Requirements Document
 * Decided next time to meet to be Thursday evening
+
+**End Time**:  
+    7:15PM 
