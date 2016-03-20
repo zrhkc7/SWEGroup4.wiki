@@ -57,15 +57,47 @@
 ### Requirements Analysis
 **User Requirements**
 * Use Cases
+    * Logging In
+    * Logging Out
+    * Creating an Account
+    * Changing Password
+    * Forgot Password
 * Functional
+    * A User must be able to log in with the Password provided on Account creation.
+    * A User must be able to access Account if Password is forgotten.
+    * A User must be able to change their Password, if they are logged in.
+    * A User must be able to view pages that they are allowed to.
+    * A User must not be able to view pages that they are not allowed to.
 * Non-Functional
+    * A User should only have to log in once every week.
+    * A User should expect that only a Person that knows their email and password can log in.
+    * A User should expect to log in quickly.
+    * A User should expect pages made private are only visible to the People/Users they intend to see them.
 
 **System Requirements**
 * Use Cases
+    * Creating a User Account
+    * Authenticating a User
+    * Detecting Brute Force attempts
+    * Checking a User's permissions
 * Functional
+    * The System must be able to detect if a User's Password is being brute forced.
+    * The System must not allow a User to alter Cookies to gain access to another User's account.
+    * The System must hash and salt User Passwords.
+    * The System must allow a User to retrieve a lost Password.
+    * The System must check on each Page if the User is logged in and has access to that Page.
+    * The System should never let a User see a Page they are not allowed to see.
 * Non-Functional
+    * The System should not store Passwords.
+    * The System should not leak User Passwords, if the DB is compromised. 
+    * The System should be able to verify a User's authenticity consistently and quickly.
   
 ### Software Design
-* Sketches
-* Class List
-* Table List
+* Screens
+    * None
+* Tables
+    * [Password ERD](http://i.imgur.com/krBdfOj.png)
+    * [Session ERD](http://i.imgur.com/J15xilU.png)
+* Software Components
+    * [View Page Authentication Flow Chart](http://i.imgur.com/KAd6v1N.png)
+    * [Log-in Authorization Flow Chart](http://i.imgur.com/yRuoBET.png)
