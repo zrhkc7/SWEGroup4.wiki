@@ -1,4 +1,6 @@
-# User Connections - Design
+# User Connections - Design  
+* Author
+    * Quinton Miller
 ## Screens
 ### Mutual Friends
 When viewing another User's Profile, you should be able to see any Friends that you share with the User. This allows the User to see that the Profile they are viewing is of a real person that their Friend's know.
