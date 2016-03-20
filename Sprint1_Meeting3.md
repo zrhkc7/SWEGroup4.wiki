@@ -2,11 +2,8 @@
 Mar 20, 2016  
 **Attendees**:   
     Zach Hogan 
-
     Keenan Shumard  
-
     Quinton Miller 
-
 **Place**:  
    Student Center  
 **Start Time**:  
