@@ -1,19 +1,15 @@
-Date:
-Mar 13, 2016
-Attendees:
-Keenan Shumard
-Quinton Miller
-Zach Hogan
-Jordan Jones
-Place:
-McDonald's on Nifong
-Start Time:
-7:30PM
-
-Discuss individual's ERDs
-Discussed testing implementation
-Combining ERDs
-Sent email to Justin over confusion on UI thing
-Partially finished combining
-Decided to meet again before end of sprint to finish ERD
-Decided DDL needs to be done by Thursday
+**Date**:  
+Mar 20, 2016  
+**Attendees**:   
+    Zach Hogan 
+    Keenan Shumard  
+    Quinton Miller 
+**Place**:  
+   Student Center  
+**Start Time**:  
+    5:00PM  
+  
+* Make Google Document with final PDF Requirements Document
+* Complied everyone's work into one cohesive document
+* Submitted Final Requirements Document
+* Decided next time to meet to be Thursday evening
