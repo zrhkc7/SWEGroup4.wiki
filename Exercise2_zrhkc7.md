@@ -17,7 +17,3 @@ Due 2016-03-19 10:00:00 PM
 * https://swegroup4.slack.com/files/zrhkc7/F0T172Z9C/skillsexpeduml.pdf
 * https://swegroup4.slack.com/files/zrhkc7/F0T1K9XCY/uploads.pdf
 
-<h1>Hey</h1>
-<h6>Hey</h6>
-<head>Hey</head>
-<heading>Hey</heading>
