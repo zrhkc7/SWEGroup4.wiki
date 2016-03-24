@@ -1,4 +1,5 @@
 **Date**: 3/24/16
 
 **Test Cases**
-* ex.
+* See if the dummy data entered shows up on the page - validation
+* Enter a change to the database to see if real data shows up and edits the page - verification
