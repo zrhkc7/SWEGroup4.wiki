@@ -10,3 +10,6 @@
 **Integration Testing**
 * Add a photo and see if it pushes text too far out of place - validation
 
+**Regression Testing** 
+* Check in future sprints to see if all the above tests still work in future test cases to see if future updates have messed up previous functionality. 
+
