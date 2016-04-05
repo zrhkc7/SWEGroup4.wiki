@@ -38,8 +38,7 @@
 1. The system should have access to geolocation.
 2. The system should have access to a database with user profiles.
 
+## Links
+[ERDs from previous week's of work (sprint 1)](https://swegroup4.slack.com/files/jordan/F0U1ME927/job_historyerd.png)
 
-
-[ERDs](https://swegroup4.slack.com/files/jordan/F0U1ME927/job_historyerd.png)
-
-[Ex2 Graphs and REQs](https://swegroup4.slack.com/files/jordan/F0U3GJ36E/reqs_swe_group4.docx)
+[Ex2 Graphs and REQs listed above in doc format](https://swegroup4.slack.com/files/jordan/F0U3GJ36E/reqs_swe_group4.docx)
