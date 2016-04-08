@@ -19,4 +19,4 @@
 * Talked about revising the Requirements Document
 
 **End Time**:  
-    7:30PM 
+    8:00PM 
