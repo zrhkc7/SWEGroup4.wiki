@@ -1,22 +1,30 @@
-**Date**: 3/24/16
+**Date**: 04/07/16
 
 **Attendees**:   
     Zach Hogan, 
     Keenan Shumard,  
     Quinton Miller, 
-    Jordan Jones
+    Jordan Jones,
+    Austin
 
 **Place**:  
    McDonalds 
 **Start Time**:  
     6:00PM  
   
-* Finalized ERD
-* Created all the DDL
-* Populated the database
-* Created Testing Scenarios
-* Turned in Sprint1
-* Talked about revising the Requirements Document
+* Discussed Sprint 1 grade and problems
+* Discussed creating DML for insert, update, delete, etc
+* Things to do: Create UI for user profile, group profile, homepage. Create DML (Split up by table). Create stub calls. Figure out something for roles and user management.
+* Split up DML by table:
+    * Quinton: user, password, session
+    * Zach: skill, endorsement
+    * Keenan: message, education, friendship
+    * Jordan: photo, post
+    * Austin: job history, view
+* Put DML in /DML/table.dml  
+* Zach will do UI
+* Sent email regarding confusions on "roles and user management"
+* Quinton will take stub calls and split up if need be
 
 **End Time**:  
     8:00PM 
