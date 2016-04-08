@@ -8,7 +8,7 @@
     Austin
 
 **Place**:  
-   McDonalds 
+   McDonalds  
 **Start Time**:  
     6:00PM  
   
@@ -27,4 +27,4 @@
 * Quinton will take stub calls and split up if need be
 
 **End Time**:  
-    7:30PM 
+    8:00PM 
