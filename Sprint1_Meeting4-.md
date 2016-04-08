@@ -1,11 +1,10 @@
 **Date**: 3/24/16
 
 **Attendees**:   
-    Zach Hogan, 
-    Keenan Shumard,  
-    Quinton Miller, 
-    Jordan Jones,
-    A
+    Zach Hogan 
+    Keenan Shumard  
+    Quinton Miller 
+    Jordan Jones
 
 **Place**:  
    McDonalds  
