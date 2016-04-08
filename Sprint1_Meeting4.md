@@ -27,4 +27,4 @@
 * Quinton will take stub calls and split up if need be
 
 **End Time**:  
-    8:00PM 
+    7:30PM 
